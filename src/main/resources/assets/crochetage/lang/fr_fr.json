@@ -1,0 +1,14 @@
+{
+  "item.crochetage.lockpick": "Crochet",
+  "crochetage.lock.title": "Crochetage",
+  "crochetage.need_pick": "Ce coffre est verrouillé. Il faut un crochet.",
+  "crochetage.success": "La serrure cède.",
+  "subtitles.crochetage.unlock": "Cadenas déverrouillé",
+  "crochetage.fail": "Raté. La serrure tient.",
+  "crochetage.hint": "Espace ou clic dans la zone verte",
+  "crochetage.difficulty.easy": "Serrure simple",
+  "crochetage.difficulty.medium": "Serrure moyenne",
+  "crochetage.difficulty.hard": "Serrure dure",
+  "crochetage.difficulty.expert": "Serrure experte",
+  "crochetage.difficulty.master": "Serrure de maître"
+}

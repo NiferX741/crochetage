@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.niferx.crochetage.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RandomizableContainerMixin"
+  ],
+  "client": [
+    "LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

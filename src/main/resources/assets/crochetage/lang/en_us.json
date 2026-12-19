@@ -1,0 +1,14 @@
+{
+  "item.crochetage.lockpick": "Lockpick",
+  "crochetage.lock.title": "Lockpicking",
+  "crochetage.need_pick": "This chest is locked. You need a lockpick.",
+  "crochetage.success": "The lock gives way.",
+  "subtitles.crochetage.unlock": "Lock unlocked",
+  "crochetage.fail": "Missed. The lock holds.",
+  "crochetage.hint": "Space or click inside the green zone",
+  "crochetage.difficulty.easy": "Simple lock",
+  "crochetage.difficulty.medium": "Average lock",
+  "crochetage.difficulty.hard": "Hard lock",
+  "crochetage.difficulty.expert": "Expert lock",
+  "crochetage.difficulty.master": "Master lock"
+}

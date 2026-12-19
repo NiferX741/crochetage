@@ -1,0 +1,8 @@
+{
+  "unlock": {
+    "subtitle": "subtitles.crochetage.unlock",
+    "sounds": [
+      "crochetage:unlock"
+    ]
+  }
+}

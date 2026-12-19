@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="crochetage"
+version="1.0.0"
+displayName="Crochetage"
+authors="NiferX"
+description='''Les coffres, tonneaux et coffres-wagons générés avec un butin sont verrouillés. Il faut un crochet, et réussir le mini-jeu, pour les ouvrir. Les coffres posés par un joueur restent normaux.'''
+
+[[dependencies.crochetage]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.crochetage]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"
